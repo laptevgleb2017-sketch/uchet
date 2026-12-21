@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Вендоринг библиотек — не коммитим (тяжёлый, платформозависимый)
+libs/
+
+# Артефакты сборки
+build/
+dist/
+*.spec.bak
+
+# Данные приложения
+settings.json
+dict_*.json
+journal.log
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
